@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tommy Moore Engineering and Construction Company</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-900">
+                TOMMY MOORE <span class="text-orange-600">ENGINEERING</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold">
+                <a href="#home" class="hover:text-orange-600 transition">Home</a>
+                <a href="#about" class="hover:text-orange-600 transition">About</a>
+                <a href="#services" class="hover:text-orange-600 transition">Services</a>
+                <a href="#projects" class="hover:text-orange-600 transition">Projects</a>
+                <a href="#contact" class="bg-blue-900 text-white px-6 py-2 rounded hover:bg-blue-800 transition">Contact Us</a>
+            </div>
+            <button class="md:hidden text-2xl" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-4 space-y-4">
+            <a href="#home" class="block hover:text-orange-600">Home</a>
+            <a href="#about" class="block hover:text-orange-600">About</a>
+            <a href="#services" class="block hover:text-orange-600">Services</a>
+            <a href="#projects" class="block hover:text-orange-600">Projects</a>
+            <a href="#contact" class="block text-blue-900 font-bold">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center text-white">
+        <div class="absolute inset-0 bg-black opacity-60 z-10"></div>
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1503387762-592dee58c460?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center"></div>
+        <div class="relative z-20 text-center px-6">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4">Building Your Vision, <br>Engineering Excellence</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">Tommy Moore Engineering and Construction Company provides top-tier infrastructure solutions with precision and integrity.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#projects" class="bg-orange-600 hover:bg-orange-700 text-white px-8 py-3 rounded-lg text-lg font-bold transition">View Our Projects</a>
+                <a href="#contact" class="bg-transparent border-2 border-white hover:bg-white hover:text-blue-900 text-white px-8 py-3 rounded-lg text-lg font-bold transition">Get a Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Construction Site" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-6">About Tommy Moore Engineering</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+      With decades of experience in the industry, Tommy Moore Engineering and Construction Company has established itself as a leader in civil engineering and commercial construction. We pride ourselves on our commitment to safety, quality, and innovative engineering solutions.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Our team of dedicated professionals works tirelessly to ensure every project is completed on time, within budget, and to the highest standards of excellence.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-4xl font-bold text-orange-600">150+</h4>
+                            <p class="text-gray-500">Projects Completed</p>
+                        </div>
+                        <div>
+                            <h4 class="text-4xl font-bold text-orange-600">25+</h4>
+                            <p class="text-gray-500">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-blue-900 mb-12">Our Core Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-drafting-compass"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Civil Engineering</h3>
+                    <p class="text-gray-600">Comprehensive structural design and infrastructure planning for modern urban development.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-hard-hat"></i></div>
+                    <h3 class="text-xl font-bold mb-4">General Construction</h3>
+                    <p class="text-gray-600">From residential complexes to industrial facilities, we build with durability and style.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition">
+                    <div class="text-orange-600 text-4xl mb-4"><i class="fas fa-tasks"></i></div>
+                    <h3 class="text-xl font-bold mb-4">Project Management</h3>
+                    <p class="text-gray-600">End-to-end management ensuring efficiency, safety, and regulatory compliance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-blue-900 mb-12 text-center">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Project 1" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-blue-900 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <div class="text-center text-white p-4">
+                            <h4 class="text-xl font-bold">Skyline Plaza</h4>
+                            <p>Commercial Development</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1541976590-71394168159b?ixlib=rb-1.2.
+                                      1&auto=format&fit=crop&w=600&q=80" alt="Project 2" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-blue-900 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <div class="text-center text-white p-4">
+                            <h4 class="text-xl font-bold">Bridge Connect</h4>
+                            <p>Infrastructure Engineering</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Project 3" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-blue-900 bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-500">
+                        <div class="text-center text-white p-4">
+                            <h4 class="text-xl font-bold">Industrial Hub</h4>
+                            <p>Industrial Construction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">Get In Touch</h2>
+                    <p class="mb-8">Ready to start your next project? Contact us today for a consultation and free estimate.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-map-marker-alt text-orange-600"></i>
+                            <span>123 Construction Way, Engineering City, EC 45678</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-phone text-orange-600"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-envelope text-orange-600"></i>
+                            <span>info@tommymoore.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 bg-white p-8 rounded-lg text-gray-900">
+                    <form id="contact-form">
+                        <div class="mb-4">
+                            <label class="block mb-2 font-semibold">Full Name</label>
+                            <input type="text" class="w-full p-3 border rounded focus:outline-none focus:border-orange-600" placeholder="Your Name">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block mb-2 font-semibold">Email Address</label>
+                            <input type="email" class="w-full p-3 border rounded focus:outline-none focus:border-orange-600" placeholder="Your Email">
+                        </div>
+                        <div class="mb-4">
+                            <label class="block mb-2 font-semibold">Message</label>
+                            <textarea class="w-full p-3 border rounded h-32 focus:outline-none focus:border-orange-600" placeholder="Project Details"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-orange-600 text-white font-bold py-3 rounded hover:bg-orange-700 transition">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 border-t border-gray-800">
+       <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold text-white mb-4">
+                TOMMY MOORE <span class="text-orange-600">ENGINEERING</span>
+            </div>
+            <p class="mb-6">Building the future with excellence and integrity.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2026 Tommy Moore Engineering and Construction Company. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
